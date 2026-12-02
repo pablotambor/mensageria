@@ -1,0 +1,6 @@
+services:
+  elasticmq:
+    image: softwaremill/elasticmq-native
+    container_name: hemotrack-elasticmq
+    ports:
+      - "9324:9324"
